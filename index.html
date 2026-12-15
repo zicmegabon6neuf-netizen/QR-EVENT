@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QR EVENT — Billetterie intelligente</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html5-qrcode/2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+<header><div class="brand">QR <span>EVENT</span></div><div id="userbar"></div></header>
+<main>
+<section id="login" class="panel login">
+  <p class="eyebrow">BILLETTERIE • INVITATIONS • CONTRÔLE D'ACCÈS</p><h1>Chaque entrée<br><span>compte.</span></h1>
+  <p class="muted">Connectez-vous à votre espace QR EVENT.</p>
+  <form id="loginForm"><input id="email" type="email" placeholder="Adresse e-mail" required value="organisateur@qrevent.demo">
+  <input id="password" type="password" placeholder="Mot de passe" required value="Demo1234!"><button>Se connecter</button></form>
+  <small>Démo : organisateur@qrevent.demo / Demo1234!<br>Admin : admin@qrevent.demo / Demo1234!<br>Agent : agent@qrevent.demo / Demo1234!</small>
+</section>
+<section id="app" hidden>
+  <nav><button data-tab="dashboard" class="active">Vue d'ensemble</button><button data-tab="events">Événements</button><button data-tab="tickets">Billets & QR</button><button data-tab="scanner">Scanner</button><button data-tab="finance">Finances</button></nav>
+  <div id="dashboard" class="view"></div><div id="events" class="view" hidden></div>
+  <div id="tickets" class="view" hidden></div><div id="scanner" class="view" hidden></div>
+  <div id="finance" class="view" hidden></div>
+</section>
+</main>
+<footer>QR EVENT · Démonstrateur MVP · Paiements réels non activés</footer>
+<div id="toast"></div>
+<script src="/static/app.js"></script>
+</body></html>
